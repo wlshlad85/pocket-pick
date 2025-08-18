@@ -122,7 +122,7 @@ The following MCP tools are available in Pocket Pick:
 
 ## Using with Claude
 
-After setting up Pocket Pick as an MCP server for Claude Code, you can use it your conversations:
+After setting up Pocket Pick as an MCP server for Claude Code, you can use it in your conversations:
 
 ### Adding Items
 
